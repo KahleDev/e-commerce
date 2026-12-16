@@ -559,6 +559,19 @@ PHONE RESPONSIVENESS
   .highlight:not(:last-child) {
     margin-bottom: 24px;
   }
- 
+  
+}
 
+
+/*
+
+SMALLER PHONE RESPONSIVENESS
+
+*/
+
+@media (max-width: 448px) {
+  .section__title {
+    margin-top: 70px;
+  
+  }
 }
